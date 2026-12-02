@@ -9,11 +9,11 @@ Folder: [halloween](./halloween)
 
 The zip contains these three wallpapers. They are also in the folder next to the zip:
 
-![1 halloween](./halloween/1%20halloween.png)
+![1 foggy moon](./halloween/1%20foggy%20moon.png)
 
-![2 Halloween](./halloween/2%20Halloween%20.png)
+![2 monster parade](./halloween/2%20monster%20parade.png)
 
-![3 halloween](./halloween/3%20halloween.png)
+![3 trick or treat](./halloween/3%20trick%20or%20treat.png)
 
 ## Metal
 
