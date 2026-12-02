@@ -27,10 +27,10 @@ Folder: [metal](./metal)
 
 Folder: [take-me-home](./take-me-home)
 
-![1 homesick dreams](./take-me-home/1-homesick-dreams.jpg)
+![1 homesick dreams](./take-me-home/1-homesick-dreams.webp)
 
-![2 window seat](./take-me-home/2-window-seat.jpg)
+![2 window seat](./take-me-home/2-window-seat.webp)
 
-![3 lights of home](./take-me-home/3-lights-of-home.jpg)
+![3 lights of home](./take-me-home/3-lights-of-home.webp)
 
-![4 the long view](./take-me-home/4-the-long-view.jpg)
+![4 the long view](./take-me-home/4-the-long-view.webp)
