@@ -3,15 +3,25 @@ Wallpapers for omarchy linux
 
 ## Halloween
 
-[omarchy halloween wallpaper-compressed.zip](./omarchy%20halloween%20wallpaper-compressed.zip)
+Folder: [halloween](./halloween)
 
-The zip contains these three wallpapers. They are also in the repo next to the zip:
+[omarchy halloween wallpaper-compressed.zip](./halloween/omarchy%20halloween%20wallpaper-compressed.zip)
 
-![1 halloween](./1%20halloween.png)
+The zip contains these three wallpapers. They are also in the folder next to the zip:
 
-![2 Halloween](./2%20Halloween%20.png)
+![1 halloween](./halloween/1%20halloween.png)
 
-![3 halloween](./3%20halloween.png)
+![2 Halloween](./halloween/2%20Halloween%20.png)
+
+![3 halloween](./halloween/3%20halloween.png)
+
+## Metal
+
+Folder: [metal](./metal)
+
+![4 metal omarchy](./metal/4%20metal%20omarchy.png)
+
+![5 red metal omarchy](./metal/5%20red%20metal%20omarchy.png)
 
 ## Take Me Home
 
