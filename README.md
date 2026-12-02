@@ -19,9 +19,9 @@ The zip contains these three wallpapers. They are also in the folder next to the
 
 Folder: [metal](./metal)
 
-![4 metal omarchy](./metal/4%20metal%20omarchy.png)
+![1 metal omarchy](./metal/1%20metal%20omarchy.png)
 
-![5 red metal omarchy](./metal/5%20red%20metal%20omarchy.png)
+![2 red metal omarchy](./metal/2%20red%20metal%20omarchy.png)
 
 ## Take Me Home
 
