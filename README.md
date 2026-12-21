@@ -3,9 +3,7 @@ Wallpapers for omarchy linux
 
 ## Aurora
 
-Folder: [aurora](./aurora)
-
-![1 aurora](./aurora/1-aurora.webp)
+![Aurora](./Aurora%20.png)
 
 ## Halloween
 
