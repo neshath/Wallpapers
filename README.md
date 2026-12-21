@@ -1,6 +1,12 @@
 # Wallpapers
 Wallpapers for omarchy linux
 
+## Aurora
+
+Folder: [aurora](./aurora)
+
+![1 aurora](./aurora/1-aurora.webp)
+
 ## Halloween
 
 Folder: [halloween](./halloween)
