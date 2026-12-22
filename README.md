@@ -3,9 +3,7 @@ Wallpapers for omarchy linux
 
 ## Aurora
 
-Also available as a smaller WebP: [Aurora .webp](./Christmas/Aurora%20.webp)
-
-![Aurora](./Christmas/Aurora%20.png)
+![Aurora](./Christmas/Aurora%20.webp)
 
 ## Halloween
 
