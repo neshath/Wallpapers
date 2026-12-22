@@ -1,9 +1,19 @@
 # Wallpapers
 Wallpapers for omarchy linux
 
-## Aurora
+## Christmas
+
+Folder: [Christmas](./Christmas)
 
 ![Aurora](./Christmas/Aurora%20.webp)
+
+Aurora is also available as a 10-second video wallpaper, with sound:
+
+| Size | MP4 | WebM |
+|---|---|---|
+| 8K (7680×4320) | [MP4](./Christmas/Aurora%20cabin%208K.mp4) (11 MB) | [WebM](./Christmas/Aurora%20cabin%208K.webm) (5.5 MB) |
+| 6K (6144×3456) | [MP4](./Christmas/Aurora%20cabin%206K.mp4) (8 MB) | [WebM](./Christmas/Aurora%20cabin%206K.webm) (4 MB) |
+| 4K (3840×2160) | [MP4](./Christmas/Aurora%20cabin%204K.mp4) (23 MB) | [WebM](./Christmas/Aurora%20cabin%204K.webm) (3 MB) |
 
 ## Halloween
 
