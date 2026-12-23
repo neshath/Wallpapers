@@ -37,6 +37,14 @@ Folder: [metal](./metal)
 
 ![2 red metal omarchy](./metal/2%20red%20metal%20omarchy.png)
 
+## Pagani
+
+Folder: [pagani](./pagani)
+
+![1 tokyo snow](./pagani/1-tokyo-snow.webp)
+
+![2 moonlit ice](./pagani/2-moonlit-ice.webp)
+
 ## Take Me Home
 
 Folder: [take-me-home](./take-me-home)
