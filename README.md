@@ -45,6 +45,8 @@ Folder: [pagani](./pagani)
 
 ![2 moonlit ice](./pagani/2-moonlit-ice.webp)
 
+![3 neon tunnel](./pagani/3-neon-tunnel.webp)
+
 ## Take Me Home
 
 Folder: [take-me-home](./take-me-home)
