@@ -66,3 +66,7 @@ Folder: [2027](./2027)
 ![Human Machine Dawn](./2027/human-machine-dawn.webp)
 
 **Human Machine Dawn** — a neon sunset at the meeting point of humanity and technology.
+
+![Human Machine Dawn — close crop](./2027/human-machine-dawn-close.webp)
+
+**Human Machine Dawn — close crop** — a tighter 16:9 variant for a stronger focal point.
